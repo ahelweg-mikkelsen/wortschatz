@@ -1249,7 +1249,7 @@
  {
   "id":"s0103",
   "de":"Insgesamt war es nett, aber wir haben immer nur über die Arbeit geredet.",
-  "da":"Alt i alt var det hyggeligt, men vi talte hele tiden kun om arbejdet.",
+  "da":"Alt i alt var det hyggeligt, men vi snakkede hele tiden kun om arbejdet.",
   "target_lemmas":[
    "insgesamt",
    "immer",
@@ -2104,7 +2104,7 @@
  {
   "id":"s0174",
   "de":"In unserer Straße reden alle über sein Geld: zehntausend Euro pro Monat!",
-  "da":"På vores vej taler alle om hans penge: ti tusind euro om måneden!",
+  "da":"På vores vej snakker alle om hans penge: ti tusind euro om måneden!",
   "target_lemmas":[
    "Geld",
    "pro",
@@ -4428,7 +4428,7 @@
  {
   "id":"s0368",
   "de":"Wir haben eben über die Zusammenarbeit geredet.",
-  "da":"Vi har lige talt om samarbejdet.",
+  "da":"Vi har lige snakket om samarbejdet.",
   "target_lemmas":[
    "eben",
    "reden",
@@ -7669,7 +7669,7 @@
  {
   "id":"s0636",
   "de":"Vor der Wahl reden alle über Sicherheit, doch wer sorgt dafür?",
-  "da":"Før valget taler alle om sikkerhed, men hvem sørger for det?",
+  "da":"Før valget snakker alle om sikkerhed, men hvem sørger for det?",
   "target_lemmas":[
    "Wahl",
    "dafür",
@@ -27186,7 +27186,7 @@
  {
   "id":"s2286",
   "de":"Der Obmann der lokalen Akademie redet in einem Tempo, dass niemand mitkommt.",
-  "da":"Formanden for det lokale akademi taler i et tempo, så ingen kan følge med.",
+  "da":"Formanden for det lokale akademi snakker i et tempo, så ingen kan følge med.",
   "target_lemmas":[
    "Akademie",
    "Obmann",
@@ -33700,7 +33700,7 @@
  {
   "id":"s2838",
   "de":"Der Historiker redete stundenlang.",
-  "da":"Historikeren talte i timevis.",
+  "da":"Historikeren snakkede i timevis.",
   "target_lemmas":[
    "Historiker"
   ],
@@ -48262,7 +48262,7 @@
  {
   "id":"s4131",
   "de":"Heutzutage reden meine Eltern beim Frühstück nur noch über den Bebauungsplan.",
-  "da":"Nu om dage taler mine forældre kun om lokalplanen ved morgenmaden.",
+  "da":"Nu om dage snakker mine forældre kun om lokalplanen ved morgenmaden.",
   "target_lemmas":[
    "Frühstück",
    "Bebauungsplan",
@@ -50904,7 +50904,7 @@
  {
   "id":"s4361",
   "de":"Kaum eingesetzt, redet der neue Spitzenkandidat unendlich lange über sich selbst.",
-  "da":"Knap er han udpeget, før den nye spidskandidat taler uendelig længe om sig selv.",
+  "da":"Knap er han udpeget, før den nye spidskandidat snakker uendelig længe om sig selv.",
   "target_lemmas":[
    "Spitzenkandidat",
    "unendlich",
@@ -54592,7 +54592,7 @@
  {
   "id":"s4694",
   "de":"Anstatt ständig zu streiten, solltet ihr lieber in Ruhe miteinander reden.",
-  "da":"I stedet for hele tiden at skændes burde I hellere tale roligt med hinanden.",
+  "da":"I stedet for hele tiden at skændes burde I hellere snakke roligt med hinanden.",
   "target_lemmas":[
    "anstatt"
   ],
@@ -56322,7 +56322,7 @@
  {
   "id":"s4853",
   "de":"Beim Mittagessen redeten alle nur über das Foul in der letzten Minute.",
-  "da":"Under frokosten talte alle kun om forseelsen i sidste minut.",
+  "da":"Under frokosten snakkede alle kun om forseelsen i sidste minut.",
   "target_lemmas":[
    "Foul",
    "Mittagessen"

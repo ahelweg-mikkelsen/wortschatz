@@ -1201,12 +1201,12 @@
  },
  {
   "id":"o0203",
-  "de":"sprechen, reden",
+  "de":"sprechen",
   "de_visning":"sprechen",
-  "synonymer":"reden",
+  "synonymer":null,
   "da":"at tale",
   "da_visning":"tale",
-  "kategorier":"verbum verber udsagnsord  uregelmæssigt verbum uregelmæssige verber stærke verber kommunikation & sprog verbum verber udsagnsord  kommunikation & sprog",
+  "kategorier":"verbum verber udsagnsord  uregelmæssigt verbum uregelmæssige verber stærke verber kommunikation & sprog",
   "level":1
  },
  {
@@ -6400,7 +6400,7 @@
   "level":1
  },
  {
-  "id":"o0849-2",
+  "id":"o0849",
   "de":"reden",
   "de_visning":"reden",
   "synonymer":null,
