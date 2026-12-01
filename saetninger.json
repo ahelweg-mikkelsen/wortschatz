@@ -16063,7 +16063,7 @@
  {
   "id":"s1343",
   "de":"Wir beobachten, dass die ganze Branche Aufträge an Firmen im Ausland abgibt.",
-  "da":"Vi observerer, at hele branchen afgiver opgaver til firmaer i udlandet.",
+  "da":"Vi observerer, at hele branchen afgiver ordrer til firmaer i udlandet.",
   "target_lemmas":[
    "beobachten",
    "abgeben",
@@ -19374,7 +19374,7 @@
  {
   "id":"s1625",
   "de":"Neben seiner Tätigkeit als Lehrer bemüht sich der Komponist um Aufträge.",
-  "da":"Ved siden af sit arbejde som lærer bestræber komponisten sig på at få opgaver.",
+  "da":"Ved siden af sit arbejde som lærer bestræber komponisten sig på at få ordrer.",
   "target_lemmas":[
    "Tätigkeit",
    "bemühen",
@@ -26503,7 +26503,7 @@
  {
   "id":"s2228",
   "de":"Sie hat den Auftrag perfekt ausgeführt, umso mehr hofft sie auf eine Erhöhung.",
-  "da":"Hun har udført opgaven perfekt, så meget desto mere håber hun på en lønforhøjelse.",
+  "da":"Hun har udført ordren perfekt, så meget desto mere håber hun på en lønforhøjelse.",
   "target_lemmas":[
    "ausführen",
    "umso",
@@ -28760,7 +28760,7 @@
  {
   "id":"s2420",
   "de":"Die Firma, die den Auftrag ausführte, hat den Wasserschaden verursacht.",
-  "da":"Firmaet, der udførte opgaven, har forårsaget vandskaden.",
+  "da":"Firmaet, der udførte ordren, har forårsaget vandskaden.",
   "target_lemmas":[
    "ausführen",
    "verursachen"
@@ -58704,7 +58704,7 @@
  {
   "id":"s5065",
   "de":"Die Woche ist um, und der Auftrag war ein voller Erfolg.",
-  "da":"Ugen er omme, og opgaven var en fuld succes.",
+  "da":"Ugen er omme, og ordren var en fuld succes.",
   "target_lemmas":[
    "Auftrag",
    "Erfolg",

@@ -3941,12 +3941,12 @@
  },
  {
   "id":"o0538",
-  "de":"die Aufgabe, der Auftrag",
+  "de":"die Aufgabe",
   "de_visning":"die Aufgabe",
-  "synonymer":"der Auftrag",
+  "synonymer":null,
   "da":"opgave",
   "da_visning":"opgave",
-  "kategorier":"substantiv substantiver navneord hunkøn femininum handlinger, processer & hændelser substantiv substantiver navneord hankøn maskulinum økonomi, arbejde & erhvervsliv",
+  "kategorier":"substantiv substantiver navneord hunkøn femininum handlinger, processer & hændelser",
   "level":2
  },
  {
@@ -7200,7 +7200,7 @@
   "level":2
  },
  {
-  "id":"o0949-2",
+  "id":"o0949",
   "de":"der Auftrag, der Befehl",
   "de_visning":"der Auftrag",
   "synonymer":"der Befehl",
