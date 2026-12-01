@@ -11055,7 +11055,7 @@
  {
   "id":"s0915",
   "de":"Dafür habe ich heute keinen Kopf.",
-  "da":"Det har jeg ikke overskud til i dag.",
+  "da":"Det har jeg ikke hovedet til i dag.",
   "target_lemmas":[
    "dafür",
    "Kopf"
@@ -38801,7 +38801,7 @@
  {
   "id":"s3286",
   "de":"Meine Kollegin erhofft sich von dem neuen Job eine steile Karriere.",
-  "da":"Min kollega håber på en hurtig karriere med det nye job.",
+  "da":"Min kollega håber på en kometkarriere med det nye job.",
   "target_lemmas":[
    "Kollegin",
    "steil",
@@ -45697,7 +45697,7 @@
  {
   "id":"s3904",
   "de":"Wenn wir den Zug noch erwischen wollen, müssen wir einen Zahn zulegen.",
-  "da":"Hvis vi stadig vil nå toget, må vi sætte farten op.",
+  "da":"Hvis vi stadig vil nå toget, må vi sætte tempoet en tand op.",
   "target_lemmas":[
    "erwischen",
    "Zahn"
