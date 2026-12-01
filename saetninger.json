@@ -746,7 +746,7 @@
  {
   "id":"s0062",
   "de":"In der Sitzung berichtete die Feuerwehr, wie ihr die Rettung der Kinder gelang.",
-  "da":"På mødet fortalte brandvæsenet, hvordan det lykkedes at redde børnene.",
+  "da":"På mødet fortalte brandvæsenet, hvordan redningen af børnene lykkedes.",
   "target_lemmas":[
    "gelingen",
    "Feuerwehr",
@@ -1212,7 +1212,7 @@
  {
   "id":"s0100",
   "de":"Im Februar bildet sich auf dem See links vom Haus Eis.",
-  "da":"I februar dannes der is på søen til venstre for huset.",
+  "da":"I februar danner der sig is på søen til venstre for huset.",
   "target_lemmas":[
    "Februar",
    "bilden",
@@ -1960,7 +1960,7 @@
  {
   "id":"s0162",
   "de":"Wenn sie Vierte wird, reicht das, um im Wettbewerb weiterzukommen.",
-  "da":"Hvis hun bliver nummer fire, er det nok til at gå videre i konkurrencen.",
+  "da":"Hvis hun bliver nummer fire, rækker det til at gå videre i konkurrencen.",
   "target_lemmas":[
    "viert",
    "wenn",
@@ -2409,7 +2409,7 @@
  {
   "id":"s0200",
   "de":"Ab heute gilt die Regel: vier Tage arbeiten, ohne weniger zu verdienen.",
-  "da":"Fra i dag gælder reglen: fire dages arbejde uden at tjene mindre.",
+  "da":"Fra i dag gælder reglen: arbejde fire dage uden at tjene mindre.",
   "target_lemmas":[
    "vier",
    "ohne",
@@ -3844,7 +3844,7 @@
  {
   "id":"s0319",
   "de":"Morgen hat die Hälfte der Stadt kein Wasser, kündigte die Gemeinde an.",
-  "da":"I morgen er halvdelen af byen uden vand, meddelte kommunen.",
+  "da":"I morgen har halvdelen af byen ikke noget vand, meddelte kommunen.",
   "target_lemmas":[
    "ankündigen",
    "Wasser",
@@ -7402,7 +7402,7 @@
  {
   "id":"s0614",
   "de":"In unserem Dorf sind die meisten Leute evangelisch, außer der Familie des Bäckers.",
-  "da":"I vores landsby er de fleste folk protestanter, undtagen bagerens familie.",
+  "da":"I vores landsby er de fleste folk protestantiske, undtagen bagerens familie.",
   "target_lemmas":[
    "Leute",
    "außer",
@@ -8393,7 +8393,7 @@
  {
   "id":"s0695",
   "de":"Zwar liegt das Haus am See, aber es gehört nicht uns.",
-  "da":"Ganske vist ligger huset ved søen, men det er ikke vores.",
+  "da":"Ganske vist ligger huset ved søen, men det tilhører ikke os.",
   "target_lemmas":[
    "gehören",
    "zwar",
@@ -8453,7 +8453,7 @@
  {
   "id":"s0700",
   "de":"Seit dem Sturm ist die Straße nur zu Fuß passierbar.",
-  "da":"Siden stormen har vejen kun kunnet passeres til fods.",
+  "da":"Siden stormen har vejen kun været fremkommelig til fods.",
   "target_lemmas":[
    "seit",
    "Fuß",
@@ -8769,7 +8769,7 @@
  {
   "id":"s0726",
   "de":"Ab und zu lässt der Bund die Polizei an der Grenze kontrollieren.",
-  "da":"Af og til lader forbundsregeringen politiet holde kontrol ved grænsen.",
+  "da":"Af og til lader forbundsregeringen politiet kontrollere ved grænsen.",
   "target_lemmas":[
    "ab",
    "lassen",
@@ -9375,7 +9375,7 @@
  {
   "id":"s0776",
   "de":"Der Verein organisiert solche Konzerte weiter, mittlerweile sogar zweimal im Jahr.",
-  "da":"Foreningen bliver ved med at organisere sådanne koncerter, efterhånden endda to gange om året.",
+  "da":"Foreningen organiserer fortsat sådanne koncerter, efterhånden endda to gange om året.",
   "target_lemmas":[
    "mittlerweile",
    "organisieren",
@@ -10249,7 +10249,7 @@
  {
   "id":"s0848",
   "de":"Achte darauf: Ein Löffel davon reicht.",
-  "da":"Vær opmærksom: Én skefuld af det er nok.",
+  "da":"Vær opmærksom: Én skefuld af det rækker.",
   "target_lemmas":[
    "davon",
    "reichen",
@@ -10587,7 +10587,7 @@
  {
   "id":"s0877",
   "de":"Diese Art von Holz ist auf dem Markt längst knapp.",
-  "da":"Denne slags træ har længe været en mangelvare på markedet.",
+  "da":"Denne slags træ har længe været en knap vare på markedet.",
   "target_lemmas":[
    "längst",
    "knapp",
@@ -13133,7 +13133,7 @@
  {
   "id":"s1088",
   "de":"Bei der öffentlichen Beratung im Rathaus sagte der Kandidat, der Neubau sei ihm egal.",
-  "da":"Under den offentlige drøftelse på rådhuset sagde kandidaten, at han var ligeglad med nybyggeriet.",
+  "da":"Under den offentlige drøftelse på rådhuset sagde kandidaten, at nybyggeriet var ligegyldigt for ham.",
   "target_lemmas":[
    "Beratung",
    "Neubau",
@@ -13399,7 +13399,7 @@
  {
   "id":"s1111",
   "de":"Es sei sinnvoll, die Wissenschaft stärker zu fördern, findet die Koalition.",
-  "da":"Det giver mening at fremme videnskaben mere, mener koalitionen.",
+  "da":"Det er fornuftigt at fremme videnskaben mere, mener koalitionen.",
   "target_lemmas":[
    "Koalition",
    "Wissenschaft",
@@ -15763,7 +15763,7 @@
  {
   "id":"s1316",
   "de":"Der damalige Beamte im Rathaus fand die Idee der Bewohner für einen Spielplatz toll.",
-  "da":"Den daværende embedsmand på rådhuset syntes, beboernes idé om en legeplads var fantastisk.",
+  "da":"Den daværende embedsmand på rådhuset fandt beboernes idé om en legeplads fantastisk.",
   "target_lemmas":[
    "damalig",
    "toll",
@@ -16003,7 +16003,7 @@
  {
   "id":"s1338",
   "de":"Der jungen Generation ist es nicht egal, ob im Garten heimische Pflanzen wachsen.",
-  "da":"Den unge generation er ikke ligeglad med, om der vokser hjemmehørende planter i haven.",
+  "da":"For den unge generation er det ikke ligegyldigt, om der vokser hjemmehørende planter i haven.",
   "target_lemmas":[
    "egal",
    "heimisch",
@@ -16558,7 +16558,7 @@
  {
   "id":"s1386",
   "de":"Zur Einführung der neuen Therapie macht die Klinik viel Werbung.",
-  "da":"I forbindelse med introduktionen af den nye behandling reklamerer klinikken meget.",
+  "da":"I forbindelse med introduktionen af den nye behandling laver klinikken meget reklame.",
   "target_lemmas":[
    "Werbung",
    "Klinik",
@@ -18117,7 +18117,7 @@
  {
   "id":"s1520",
   "de":"Die Lehrerin ist begeistert vom künstlerischen Umgang der Kinder mit Farben.",
-  "da":"Læreren er begejstret for børnenes kunstneriske måde at bruge farver på.",
+  "da":"Læreren er begejstret for børnenes kunstneriske omgang med farver.",
   "target_lemmas":[
    "künstlerisch",
    "Umgang",
@@ -21485,7 +21485,7 @@
  {
   "id":"s1803",
   "de":"Der Regierungschef hat Zweifel, ob das olympische Dorf rechtzeitig fertig wird.",
-  "da":"Regeringschefen tvivler på, om den olympiske landsby bliver færdig i tide.",
+  "da":"Regeringschefen er i tvivl om, hvorvidt den olympiske landsby bliver færdig i tide.",
   "target_lemmas":[
    "Regierungschef",
    "Zweifel",
@@ -23084,7 +23084,7 @@
  {
   "id":"s1937",
   "de":"Der israelischen Firma ist egal, ob sie ihr Werk in Bayern oder Sachsen ausbaut.",
-  "da":"Det israelske firma er ligeglad med, om det udbygger sin fabrik i Bayern eller Sachsen.",
+  "da":"Det er lige meget for det israelske firma, om det udbygger sin fabrik i Bayern eller Sachsen.",
   "target_lemmas":[
    "ausbauen",
    "israelisch",
@@ -23395,7 +23395,7 @@
  {
   "id":"s1964",
   "de":"Im oberen Stock stehen elf Pflanzen, um die ich mir Sorgen mache.",
-  "da":"På øverste etage står der elleve planter, som jeg er bekymret for.",
+  "da":"På øverste etage står der elleve planter, som jeg bekymrer mig om.",
   "target_lemmas":[
    "elf",
    "obere",
@@ -23866,7 +23866,7 @@
  {
   "id":"s2003",
   "de":"Wir sind glücklich, dass wir von der guten Beratung profitiert haben.",
-  "da":"Vi er glade for, at vi har haft gavn af den gode rådgivning.",
+  "da":"Vi er glade for, at vi har profiteret af den gode rådgivning.",
   "target_lemmas":[
    "profitieren",
    "glücklich",
@@ -24251,7 +24251,7 @@
  {
   "id":"s2036",
   "de":"Der General schob die verlorene Schlacht ausgerechnet auf den Regen.",
-  "da":"Generalen gav af alle ting regnen skylden for det tabte slag.",
+  "da":"Generalen skød af alle ting skylden for det tabte slag på regnen.",
   "target_lemmas":[
    "ausgerechnet",
    "schieben",
@@ -24880,7 +24880,7 @@
  {
   "id":"s2089",
   "de":"Im Archiv lagert das Erbe einer bürgerlichen Familie.",
-  "da":"I arkivet opbevares arven efter en borgerlig familie.",
+  "da":"I arkivet ligger arven efter en borgerlig familie.",
   "target_lemmas":[
    "Archiv",
    "Erbe",
@@ -24892,7 +24892,7 @@
  {
   "id":"s2090",
   "de":"Das Lokal wurde ausgezeichnet.",
-  "da":"Restauranten fik en udmærkelse.",
+  "da":"Restauranten blev prisbelønnet.",
   "target_lemmas":[
    "auszeichnen",
    "Lokal"
@@ -26539,7 +26539,7 @@
  {
   "id":"s2231",
   "de":"Aus sicherer Distanz beobachteten die Nachbarn das Geschehen auf der Straße.",
-  "da":"Fra sikker afstand iagttog naboerne det, der skete på gaden.",
+  "da":"Fra sikker afstand iagttog naboerne begivenhederne på gaden.",
   "target_lemmas":[
    "Distanz",
    "Geschehen"
@@ -27340,7 +27340,7 @@
  {
   "id":"s2299",
   "de":"Mir fällt auf, dass das Landgericht den Prozess erneut verschiebt.",
-  "da":"Jeg lægger mærke til, at landsretten igen udskyder retssagen.",
+  "da":"Det falder mig i øjnene, at landsretten igen udskyder retssagen.",
   "target_lemmas":[
    "verschieben",
    "auffallen",
@@ -27457,7 +27457,7 @@
  {
   "id":"s2309",
   "de":"„Tausend Euro genügen nicht“, bemerkte der Händler trocken.",
-  "da":"„Tusind euro er ikke nok,“ bemærkede forhandleren tørt.",
+  "da":"„Tusind euro rækker ikke,“ bemærkede forhandleren tørt.",
   "target_lemmas":[
    "tausend",
    "genügen",
@@ -27996,7 +27996,7 @@
  {
   "id":"s2355",
   "de":"Nicht alle Arbeitnehmer waren anwesend, aber das war keine Absicht.",
-  "da":"Ikke alle arbejdstagere var til stede, men det var ikke med vilje.",
+  "da":"Ikke alle arbejdstagere var til stede, men det var ikke meningen.",
   "target_lemmas":[
    "Absicht",
    "anwesend",
@@ -30300,7 +30300,7 @@
  {
   "id":"s2552",
   "de":"Man ist allzu leicht versucht, vermeintlich faule Arbeitslose zu kritisieren.",
-  "da":"Man fristes alt for let til at kritisere tilsyneladende dovne arbejdsløse.",
+  "da":"Man er alt for let fristet til at kritisere tilsyneladende dovne arbejdsløse.",
   "target_lemmas":[
    "allzu",
    "vermeintlich",
@@ -30324,7 +30324,7 @@
  {
   "id":"s2554",
   "de":"Nach der Trennung warf sie ihm vor, immer nur an sein Handwerk zu denken.",
-  "da":"Efter bruddet bebrejdede hun ham, at han altid kun tænkte på sit håndværk.",
+  "da":"Efter bruddet bebrejdede hun ham for altid kun at tænke på sit håndværk.",
   "target_lemmas":[
    "Handwerk",
    "Trennung",
@@ -31155,7 +31155,7 @@
  {
   "id":"s2624",
   "de":"Mir ist entfallen, welchen Betrag der Milliardär für sein Abenteuer im All bezahlt hat.",
-  "da":"Jeg har glemt, hvilket beløb milliardæren har betalt for sit eventyr i rummet.",
+  "da":"Det er gået mig af minde, hvilket beløb milliardæren har betalt for sit eventyr i rummet.",
   "target_lemmas":[
    "entfallen",
    "Betrag",
@@ -32680,7 +32680,7 @@
  {
   "id":"s2753",
   "de":"Genügt euch ein Tag in Berlin, oder lohnt sich ein ganzes Wochenende?",
-  "da":"Er en dag i Berlin nok for jer, eller er en hel weekend umagen værd?",
+  "da":"Rækker en dag i Berlin for jer, eller er en hel weekend umagen værd?",
   "target_lemmas":[
    "euch",
    "lohnen",
@@ -33255,7 +33255,7 @@
  {
   "id":"s2801",
   "de":"Seit der Pressekonferenz sind die Drucke des Malers online erhältlich.",
-  "da":"Siden pressemødet har malerens tryk kunnet fås online.",
+  "da":"Siden pressemødet har malerens tryk været tilgængelige online.",
   "target_lemmas":[
    "Pressekonferenz",
    "erhältlich",
@@ -33747,7 +33747,7 @@
  {
   "id":"s2842",
   "de":"Unter einem Vorsprung kurz vor dem Gipfel warteten wir das Gewitter ab.",
-  "da":"Under et klippefremspring lige under toppen ventede vi på, at tordenvejret drev over.",
+  "da":"Under et klippefremspring lige under toppen ventede vi tordenvejret af.",
   "target_lemmas":[
    "Vorsprung",
    "Gipfel"
@@ -35168,7 +35168,7 @@
  {
   "id":"s2961",
   "de":"Generell gefällt uns die Villa, nur ein Aspekt stört: die Lage.",
-  "da":"Generelt kan vi godt lide villaen, kun ét aspekt er generende: beliggenheden.",
+  "da":"Generelt kan vi godt lide villaen, kun ét aspekt generer: beliggenheden.",
   "target_lemmas":[
    "Villa",
    "Aspekt",
@@ -36653,7 +36653,7 @@
  {
   "id":"s3090",
   "de":"Ich bin morgen nur per Handy erreichbar.",
-  "da":"Jeg kan i morgen kun nås på mobilen.",
+  "da":"Jeg er i morgen kun tilgængelig på mobilen.",
   "target_lemmas":[
    "erreichbar"
   ],
@@ -37001,7 +37001,7 @@
  {
   "id":"s3121",
   "de":"Ich bedauere, dass das legendäre irakische Restaurant schließt.",
-  "da":"Jeg er ked af, at den legendariske irakiske restaurant lukker.",
+  "da":"Jeg beklager, at den legendariske irakiske restaurant lukker.",
   "target_lemmas":[
    "legendär",
    "irakisch",
@@ -39540,7 +39540,7 @@
  {
   "id":"s3354",
   "de":"Am Hauptbahnhof herrscht vor Weihnachten immer reger Betrieb.",
-  "da":"På hovedbanegården er der altid travlt op til jul.",
+  "da":"På hovedbanegården hersker der altid travlhed op til jul.",
   "target_lemmas":[
    "rege",
    "Hauptbahnhof"
@@ -39861,7 +39861,7 @@
  {
   "id":"s3383",
   "de":"Trotz aller Bemühungen der Ortsgemeinde klettern die Preise für Bauland weiter.",
-  "da":"Trods alle kommunens bestræbelser fortsætter priserne på byggegrunde med at stige.",
+  "da":"Trods alle kommunens bestræbelser klatrer priserne på byggegrunde fortsat.",
   "target_lemmas":[
    "Ortsgemeinde",
    "Bemühung",
@@ -40027,7 +40027,7 @@
  {
   "id":"s3398",
   "de":"Im Ruhestand berät mein Opa Kunden telefonisch, weil ihm langweilig ist.",
-  "da":"Som pensionist rådgiver min bedstefar kunder over telefonen, fordi han keder sig.",
+  "da":"Som pensionist rådgiver min bedstefar kunder over telefonen, fordi han har det kedeligt.",
   "target_lemmas":[
    "telefonisch",
    "Ruhestand"
@@ -40185,7 +40185,7 @@
  {
   "id":"s3412",
   "de":"Ohne die Unterschrift des Bürgermeisters verzögert sich die Öffnung des neuen Freibads.",
-  "da":"Uden borgmesterens underskrift bliver åbningen af det nye friluftsbad forsinket.",
+  "da":"Uden borgmesterens underskrift trækker åbningen af det nye friluftsbad ud.",
   "target_lemmas":[
    "Öffnung",
    "Unterschrift"
@@ -41248,7 +41248,7 @@
  {
   "id":"s3508",
   "de":"Die kirchliche Empfehlung, an Weihnachten weniger zu schenken, stieß auf gemischte Reaktionen.",
-  "da":"Den kirkelige anbefaling om at give færre gaver til jul blev mødt med blandede reaktioner.",
+  "da":"Den kirkelige anbefaling om at give færre gaver til jul mødte blandede reaktioner.",
   "target_lemmas":[
    "Empfehlung",
    "kirchlich",
@@ -41603,7 +41603,7 @@
  {
   "id":"s3539",
   "de":"Bitte bleibt nach erfolgter Landung angeschnallt, bis der Pilot das Zeichen gibt.",
-  "da":"Bliv venligst siddende med selen spændt efter landingen, indtil piloten giver tegn.",
+  "da":"Bliv venligst fastspændt efter landingen, indtil piloten giver tegn.",
   "target_lemmas":[
    "erfolgt",
    "Pilot"
@@ -42104,7 +42104,7 @@
  {
   "id":"s3583",
   "de":"Am Chaos im Studio war der Moderator maßgeblich beteiligt.",
-  "da":"Værten havde en afgørende andel i kaosset i studiet.",
+  "da":"Værten var i afgørende grad medvirkende til kaosset i studiet.",
   "target_lemmas":[
    "Moderator",
    "Chaos",
@@ -42116,7 +42116,7 @@
  {
   "id":"s3584",
   "de":"Für die Stelle ist nur die Erfahrung relevant, nicht das Geschlecht.",
-  "da":"Til stillingen er det kun erfaringen, der er relevant, ikke kønnet.",
+  "da":"Til stillingen er kun erfaringen relevant, ikke kønnet.",
   "target_lemmas":[
    "Geschlecht",
    "relevant"
@@ -42150,7 +42150,7 @@
  {
   "id":"s3587",
   "de":"Die Grafik zeigt, wie viele Menschen trotz ärztlichen Rates weiter rauchen.",
-  "da":"Grafikken viser, hvor mange mennesker der bliver ved med at ryge trods lægens råd.",
+  "da":"Grafikken viser, hvor mange mennesker der fortsat ryger trods lægens råd.",
   "target_lemmas":[
    "ärztlich",
    "rauchen",
@@ -43353,7 +43353,7 @@
  {
   "id":"s3694",
   "de":"Der alte Tunnel ist innen nur mit einer Führung zugänglich.",
-  "da":"Det indre af den gamle tunnel er kun tilgængeligt med en rundvisning.",
+  "da":"Den gamle tunnel er indvendigt kun tilgængelig med en rundvisning.",
   "target_lemmas":[
    "zugänglich",
    "innen",
@@ -44115,7 +44115,7 @@
  {
   "id":"s3761",
   "de":"Nach dem tragischen Unfall, der Schlagzeilen machte, gab es grundlegende Änderungen.",
-  "da":"Efter den tragiske ulykke, som kom i overskrifterne, skete der grundlæggende ændringer.",
+  "da":"Efter den tragiske ulykke, som skabte overskrifter, skete der grundlæggende ændringer.",
   "target_lemmas":[
    "tragisch",
    "grundlegend",
@@ -44163,7 +44163,7 @@
  {
   "id":"s3765",
   "de":"Ich ahnte nicht, wie vertraut mir sein trockener Humor schon war.",
-  "da":"Jeg anede ikke, hvor fortrolig jeg allerede var med hans tørre humor.",
+  "da":"Jeg anede ikke, hvor velkendt hans tørre humor allerede var for mig.",
   "target_lemmas":[
    "Humor",
    "ahnen",
@@ -44452,7 +44452,7 @@
  {
   "id":"s3791",
   "de":"Auf der Jahreshauptversammlung hieß es, der feste Stamm an Mitgliedern nehme ab.",
-  "da":"På den årlige generalforsamling lød det, at den faste medlemsstamme bliver mindre.",
+  "da":"På den årlige generalforsamling lød det, at den faste medlemsstamme aftager.",
   "target_lemmas":[
    "Jahreshauptversammlung",
    "Stamm",
@@ -45776,7 +45776,7 @@
  {
   "id":"s3911",
   "de":"Der amtierende Bürgermeister hat seine Teilnahme am Stadtfest zugesagt.",
-  "da":"Den siddende borgmester har givet tilsagn om at deltage i byfesten.",
+  "da":"Den siddende borgmester har givet tilsagn om sin deltagelse i byfesten.",
   "target_lemmas":[
    "amtierend",
    "zusagen"
@@ -46137,7 +46137,7 @@
  {
   "id":"s3944",
   "de":"Vor Weihnachten herrscht in der Werkstatt reges Treiben.",
-  "da":"Før jul er der travlt på værkstedet.",
+  "da":"Før jul hersker der livlig travlhed på værkstedet.",
   "target_lemmas":[
    "Werkstatt",
    "rege"
@@ -46453,7 +46453,7 @@
  {
   "id":"s3974",
   "de":"Bei den wöchentlichen Empfängen vergeht dem müden Botschafter langsam die Lust.",
-  "da":"Ved de ugentlige receptioner mister den trætte ambassadør langsomt lysten.",
+  "da":"Ved de ugentlige receptioner går lysten langsomt fra den trætte ambassadør.",
   "target_lemmas":[
    "Botschafter",
    "müde",
@@ -46933,7 +46933,7 @@
  {
   "id":"s4016",
   "de":"Im Gewerbegebiet hat ein irischer Pub eröffnet, der überraschend elegant ist.",
-  "da":"I erhvervsområdet er der åbnet en irsk pub, som er overraskende elegant.",
+  "da":"I erhvervsområdet har der åbnet en irsk pub, som er overraskende elegant.",
   "target_lemmas":[
    "elegant",
    "irisch",
@@ -47165,7 +47165,7 @@
  {
   "id":"s4036",
   "de":"Dass dir das Foto zu gestellt wirkt, finde ich nachvollziehbar.",
-  "da":"At billedet virker for opstillet på dig, kan jeg godt forstå.",
+  "da":"At billedet virker for opstillet på dig, finder jeg forståeligt.",
   "target_lemmas":[
    "nachvollziehbar",
    "gestellt"
@@ -47613,7 +47613,7 @@
  {
   "id":"s4074",
   "de":"Für die Lizenz als Pilot musste er auch Prüfungen in Physik bestehen.",
-  "da":"For at få pilotcertifikatet måtte han også bestå prøver i fysik.",
+  "da":"Til pilotcertifikatet måtte han også bestå prøver i fysik.",
   "target_lemmas":[
    "Lizenz",
    "Physik"
@@ -49866,7 +49866,7 @@
  {
   "id":"s4271",
   "de":"Nebenbei erwähnte er, dass sich die Privatisierung der Bahn verzögert.",
-  "da":"I forbifarten nævnte han, at privatiseringen af jernbanen bliver forsinket.",
+  "da":"I forbifarten nævnte han, at privatiseringen af jernbanen trækker ud.",
   "target_lemmas":[
    "verzögern",
    "Privatisierung",
@@ -50179,7 +50179,7 @@
  {
   "id":"s4298",
   "de":"Die Story über den jungen Pianisten kam beim Publikum nur mäßig an.",
-  "da":"Historien om den unge pianist blev kun moderat godt modtaget af publikum.",
+  "da":"Historien om den unge pianist gik kun nogenlunde hjem hos publikum.",
   "target_lemmas":[
    "Story",
    "mäßig",
@@ -50408,7 +50408,7 @@
  {
   "id":"s4318",
   "de":"In einem Interview griff der Darsteller die Kritiker heftig an.",
-  "da":"I et interview gik skuespilleren hårdt til angreb på anmelderne.",
+  "da":"I et interview angreb skuespilleren anmelderne heftigt.",
   "target_lemmas":[
    "angreifen",
    "Darsteller"
@@ -50602,7 +50602,7 @@
  {
   "id":"s4335",
   "de":"Mittwochs gibt's nix Warmes, das erspart uns das Kochen.",
-  "da":"Om onsdagen er der ikke noget varmt, det sparer os for at lave mad.",
+  "da":"Om onsdagen er der ikke noget varmt, det sparer os for madlavningen.",
   "target_lemmas":[
    "nix",
    "ersparen",
@@ -52732,7 +52732,7 @@
  {
   "id":"s4522",
   "de":"Der neue Bebauungsplan wirkt sich auch auf unseren Garten aus.",
-  "da":"Den nye lokalplan får også betydning for vores have.",
+  "da":"Den nye lokalplan påvirker også vores have.",
   "target_lemmas":[
    "Bebauungsplan",
    "auswirken"
@@ -53094,7 +53094,7 @@
  {
   "id":"s4555",
   "de":"Der Solist in unserem Kirchenchor ist seit seiner Geburt blind.",
-  "da":"Solisten i vores kirkekor har været blind, siden han blev født.",
+  "da":"Solisten i vores kirkekor har været blind siden sin fødsel.",
   "target_lemmas":[
    "blind",
    "Solist"
@@ -53494,7 +53494,7 @@
  {
   "id":"s4592",
   "de":"Ich habe mir beim Kochen die Finger am heißen Topf verbrannt.",
-  "da":"Jeg har brændt fingrene på den varme gryde, mens jeg lavede mad.",
+  "da":"Jeg har brændt fingrene på den varme gryde under madlavningen.",
   "target_lemmas":[
    "verbrennen"
   ],
@@ -54016,7 +54016,7 @@
  {
   "id":"s4640",
   "de":"Wegen einer technischen Störung hat unser Zug zwanzig Minuten Verspätung.",
-  "da":"På grund af en teknisk fejl er vores tog tyve minutter forsinket.",
+  "da":"På grund af en teknisk fejl har vores tog tyve minutters forsinkelse.",
   "target_lemmas":[
    "Störung"
   ],
@@ -55945,7 +55945,7 @@
  {
   "id":"s4819",
   "de":"Experten spekulieren, ob die Mieten nächstes Jahr weiter steigen.",
-  "da":"Eksperter spekulerer i, om huslejerne fortsætter med at stige næste år.",
+  "da":"Eksperter spekulerer i, om huslejerne stiger yderligere næste år.",
   "target_lemmas":[
    "spekulieren"
   ],
@@ -56621,7 +56621,7 @@
  {
   "id":"s4880",
   "de":"Der junge Töpfer feiert auf der Messe sein Debüt als Aussteller.",
-  "da":"Den unge pottemager debuterer som udstiller på messen.",
+  "da":"Den unge pottemager fejrer sin debut som udstiller på messen.",
   "target_lemmas":[
    "Aussteller",
    "Debüt"
@@ -57674,7 +57674,7 @@
  {
   "id":"s4977",
   "de":"Die Firma ist seit über hundert Jahren in unserer Stadt ansässig.",
-  "da":"Firmaet har haft hjemsted i vores by i over hundrede år.",
+  "da":"Firmaet har været hjemmehørende i vores by i over hundrede år.",
   "target_lemmas":[
    "ansässig"
   ],
@@ -57816,7 +57816,7 @@
  {
   "id":"s4990",
   "de":"Ich habe unterschätzt, wie weit der nächste Supermarkt entfernt ist.",
-  "da":"Jeg har undervurderet, hvor langt der er til det nærmeste supermarked.",
+  "da":"Jeg har undervurderet, hvor langt væk det nærmeste supermarked er.",
   "target_lemmas":[
    "Supermarkt",
    "unterschätzen"
@@ -58488,7 +58488,7 @@
  {
   "id":"s5047",
   "de":"Nichts macht mir mehr Freude als ein lachendes Kind.",
-  "da":"Intet giver mig mere glæde end et barn, der griner.",
+  "da":"Intet giver mig mere glæde end et grinende barn.",
   "target_lemmas":[
    "Freude",
    "nichts",
@@ -60938,7 +60938,7 @@
  {
   "id":"s5255",
   "de":"Die Tickets sind nur erhältlich, wenn du dich vorher anmeldest.",
-  "da":"Billetterne kan kun fås, hvis du tilmelder dig i forvejen.",
+  "da":"Billetterne er kun til at få, hvis du tilmelder dig i forvejen.",
   "target_lemmas":[
    "anmelden",
    "erhältlich"
