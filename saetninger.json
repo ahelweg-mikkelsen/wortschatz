@@ -5883,7 +5883,7 @@
  {
   "id":"s0488",
   "de":"Morgen muss ich erneut zum Arzt.",
-  "da":"I morgen skal jeg til lægen en gang til.",
+  "da":"I morgen skal jeg igen til lægen.",
   "target_lemmas":[
    "erneut",
    "morgen"
