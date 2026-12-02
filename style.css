@@ -117,3 +117,13 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 36px; }
 
 .answer-overlay { position: fixed; inset: 0; z-index: 10; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; border: 0; background: rgba(0, 0, 0, 0.6); color: var(--secondary); font: inherit; font-size: 24px; cursor: pointer; }
 .answer-overlay .answer-title { color: var(--accent); font-size: 64px; font-weight: 700; }
+
+.inflected { text-decoration: underline dotted; text-underline-offset: 5px; color: var(--text); cursor: pointer; }
+.inflection-overlay { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; border: 0; background: rgba(0, 0, 0, 0.6); font: inherit; color: var(--text); cursor: pointer; }
+.inflection-card { max-width: 100%; padding: 24px 28px; border-radius: var(--radius); background: var(--card); text-align: center; }
+.inflection-word { font-size: 34px; font-weight: 700; }
+.inflection-title { color: var(--secondary); font-size: 17px; margin-bottom: 16px; }
+.inflection-card table { margin: 0 auto; border-collapse: collapse; font-size: 22px; }
+.inflection-card th { color: var(--secondary); font-size: 15px; font-weight: 500; padding: 4px 12px; text-align: left; }
+.inflection-card td { padding: 6px 14px; text-align: left; }
+.inflection-card td.marked { color: #ff453a; font-weight: 700; }

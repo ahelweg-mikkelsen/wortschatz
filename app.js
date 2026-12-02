@@ -644,6 +644,34 @@ function renderSummary(round) {
   </div>`).join("")}</div>`;
 }
 
+function inflectionMarks(sentence) {
+  return state.inflection?.saetninger[sentence.id] ?? [];
+}
+
+function renderInflectedGerman(sentence) {
+  const characters = [...sentence.de];
+  const pieces = inflectionMarks(sentence).reduce(({ html, position }, [start, end]) => ({
+    html: `${html}${escapeHTML(characters.slice(position, start).join(""))}<span class="inflected" data-action="inflection" data-start="${start}">${escapeHTML(characters.slice(start, end).join(""))}</span>`,
+    position: end,
+  }), { html: "", position: 0 });
+  return pieces.html + escapeHTML(characters.slice(pieces.position).join(""));
+}
+
+function renderInflectionTable(sentence) {
+  const [start, end, tableKey, markedCell] = inflectionMarks(sentence).find(([markStart]) => markStart === state.inflectionMark.start);
+  const tableType = state.inflection.typer[tableKey.split("|")[0]];
+  const cells = state.inflection.tabeller[tableKey];
+  const columnCount = tableType.kolonner.length;
+  const header = tableType.kolonner.some((label) => label) ? `<tr><th></th>${tableType.kolonner.map((label) => `<th>${escapeHTML(label)}</th>`).join("")}</tr>` : "";
+  const rows = tableType.raekker.map((label, rowIndex) => `<tr><th>${escapeHTML(label)}</th>${cells.slice(rowIndex * columnCount, (rowIndex + 1) * columnCount)
+    .map((cell, columnIndex) => `<td${rowIndex * columnCount + columnIndex === markedCell ? ' class="marked"' : ""}>${escapeHTML(cell)}</td>`).join("")}</tr>`).join("");
+  return `<div class="inflection-overlay" data-action="close-inflection"><div class="inflection-card">
+    <div class="inflection-word">${escapeHTML([...sentence.de].slice(start, end).join(""))}</div>
+    <div class="inflection-title">${escapeHTML(tableType.titel)}</div>
+    <table>${header}${rows}</table>
+  </div></div>`;
+}
+
 function renderPlayer() {
   const round = state.round;
   const isSentenceRound = round.kind === "sentences";
@@ -662,7 +690,7 @@ function renderPlayer() {
           <span>${weightLabel(round.currentWeightStep)}</span>
           <button class="round-button" data-action="weight" data-direction="1" aria-label="Oftere" ${round.currentWeightStep >= WEIGHT_STEP_RANGE[1] ? "disabled" : ""}>${ICONS.up}</button>
         </div>
-        ${state.settings.showGerman || state.isTextRevealed ? `<div class="german-below">${escapeHTML(round.currentItem.de)}</div>` : ""}` : ""}
+        ${state.settings.showGerman || state.isTextRevealed ? `<div class="german-below">${renderInflectedGerman(round.currentItem)}</div>` : ""}` : ""}
         ${isSentenceRound && !round.isEndless ? `<div class="learned-wrap"><button class="learned" data-action="learned">✓ Indøvet</button></div>` : ""}`}
     ${round.playbackError ? `<p class="error">${escapeHTML(round.playbackError)}</p>` : ""}
     <div class="controls">
@@ -671,6 +699,7 @@ function renderPlayer() {
       <button class="round-button" data-action="next" aria-label="Næste" ${round.isFinished ? "disabled" : ""}>${ICONS.next}</button>
     </div>
     <div class="card">${speedRow()}</div>
+    ${isSentenceRound && state.inflectionMark?.sentenceID === round.currentItem.id ? renderInflectionTable(round.currentItem) : ""}
     ${round.isAwaitingAnswer ? `<button class="answer-overlay" data-action="continue"><span class="answer-title">Din tur</span><span>Tryk hvor som helst for at høre den tyske</span></button>` : ""}
   </div>`;
 }
@@ -704,6 +733,8 @@ const CLICK_ACTIONS = {
   "start-drill": startDrill,
   quit: quitRound,
   reveal: () => { state.isTextRevealed = true; },
+  inflection: (target) => { state.inflectionMark = { sentenceID: state.round.currentItem.id, start: Number(target.dataset.start) }; },
+  "close-inflection": () => { state.inflectionMark = null; },
   weight: (target) => state.round.changeCurrentWeightStep(Number(target.dataset.direction)),
   learned: () => { state.isTextRevealed = false; state.round.markCurrentItemLearned(); },
   play: () => state.round.togglePlayback(),
@@ -739,12 +770,13 @@ document.addEventListener("input", (event) => {
 
 async function loadData() {
   try {
-    const [sentences, words] = await Promise.all(["saetninger.json", "ord.json"].map((path) => fetch(path).then((response) => {
+    const [sentences, words, inflection] = await Promise.all(["saetninger.json", "ord.json", "boejning.json"].map((path) => fetch(path).then((response) => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     })));
     state.sentences = sentences;
     state.words = words;
+    state.inflection = inflection;
     state.sentenceByID = new Map(sentences.map((sentence) => [sentence.id, sentence]));
   } catch (error) {
     state.loadError = `Kunne ikke indlæse data (${error.message}).`;
