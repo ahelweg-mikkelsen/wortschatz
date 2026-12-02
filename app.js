@@ -771,7 +771,7 @@ document.addEventListener("input", (event) => {
 
 async function loadData() {
   try {
-    const [sentences, words, inflection] = await Promise.all(["saetninger.json", "ord.json", "boejning.json"].map((path) => fetch(path).then((response) => {
+    const [sentences, words, inflection] = await Promise.all(["saetninger.json", "ord.json", "boejning.json"].map((path) => fetch(path, { cache: "no-cache" }).then((response) => {
       if (!response.ok) throw new Error(`${path}: ${response.status}`);
       return response.json();
     })));
