@@ -658,15 +658,16 @@ function renderInflectedGerman(sentence) {
 }
 
 function renderInflectionTable(sentence) {
-  const [start, end, tableKey, markedCell] = inflectionMarks(sentence).find(([markStart]) => markStart === state.inflectionMark.start);
-  const tableType = state.inflection.typer[tableKey.split("|")[0]];
-  const cells = state.inflection.tabeller[tableKey];
+  const [start, end, tableTypeName, markedCell, endingLength] = inflectionMarks(sentence).find(([markStart]) => markStart === state.inflectionMark.start);
+  const tableType = state.inflection.typer[tableTypeName];
+  const cells = state.inflection.tabeller[tableTypeName];
+  const wordCharacters = [...sentence.de].slice(start, end);
   const columnCount = tableType.kolonner.length;
   const header = tableType.kolonner.some((label) => label) ? `<tr><th></th>${tableType.kolonner.map((label) => `<th>${escapeHTML(label)}</th>`).join("")}</tr>` : "";
   const rows = tableType.raekker.map((label, rowIndex) => `<tr><th>${escapeHTML(label)}</th>${cells.slice(rowIndex * columnCount, (rowIndex + 1) * columnCount)
     .map((cell, columnIndex) => `<td${rowIndex * columnCount + columnIndex === markedCell ? ' class="marked"' : ""}>${escapeHTML(cell)}</td>`).join("")}</tr>`).join("");
   return `<div class="inflection-overlay" data-action="close-inflection"><div class="inflection-card">
-    <div class="inflection-word">${escapeHTML([...sentence.de].slice(start, end).join(""))}</div>
+    <div class="inflection-word">${escapeHTML(wordCharacters.slice(0, wordCharacters.length - endingLength).join(""))}<span class="marked">${escapeHTML(wordCharacters.slice(wordCharacters.length - endingLength).join(""))}</span></div>
     <div class="inflection-title">${escapeHTML(tableType.titel)}</div>
     <table>${header}${rows}</table>
   </div></div>`;

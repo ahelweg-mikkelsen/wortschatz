@@ -126,4 +126,4 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 36px; }
 .inflection-card table { margin: 0 auto; border-collapse: collapse; font-size: 22px; }
 .inflection-card th { color: var(--secondary); font-size: 15px; font-weight: 500; padding: 4px 12px; text-align: left; }
 .inflection-card td { padding: 6px 14px; text-align: left; }
-.inflection-card td.marked { color: #ff453a; font-weight: 700; }
+.inflection-word .marked, .inflection-card td.marked { color: #ff453a; font-weight: 700; }
