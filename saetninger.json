@@ -2971,7 +2971,7 @@
  {
   "id":"s0247",
   "de":"Jetzt hat die Band alle Infos zum Konzert auf ihrer Seite.",
-  "da":"Nu har bandet alle oplysninger om koncerten på sin hjemmeside.",
+  "da":"Nu har bandet alle informationer om koncerten på sin hjemmeside.",
   "target_lemmas":[
    "jetzt",
    "Band",
@@ -9448,7 +9448,7 @@
  {
   "id":"s0782",
   "de":"Der zweite Sprecher hingegen hatte keine einzige neue Info.",
-  "da":"Den anden taler havde derimod ikke en eneste ny oplysning.",
+  "da":"Den anden taler havde derimod ikke en eneste ny information.",
   "target_lemmas":[
    "zweit",
    "Sprecher",
