@@ -5846,7 +5846,7 @@
  {
   "id":"s0485",
   "de":"Nachdem sie sich den Fuß verletzt hatte, wählte sie die Nummer 112.",
-  "da":"Efter at hun havde skadet sin fod, ringede hun 112.",
+  "da":"Efter at hun havde skadet foden, ringede hun 112.",
   "target_lemmas":[
    "nachdem",
    "Nummer",
@@ -15752,7 +15752,7 @@
  {
   "id":"s1315",
   "de":"Mitten im Umzug fiel ihr das dicke Buch auf den Fuß.",
-  "da":"Midt under flytningen faldt den tykke bog ned på hendes fod.",
+  "da":"Midt under flytningen faldt den tykke bog ned på foden af hende.",
   "target_lemmas":[
    "dick",
    "mitten"
@@ -20577,7 +20577,7 @@
  {
   "id":"s1726",
   "de":"Diese Brille schützt dir beim Radfahren die Augen vor scharfem Wind.",
-  "da":"De her briller beskytter dine øjne mod skarp vind, når du cykler.",
+  "da":"De her briller beskytter øjnene mod skarp vind, når du cykler.",
   "target_lemmas":[
    "dir",
    "schützen",
