@@ -658,7 +658,7 @@ function renderInflectedGerman(sentence) {
 }
 
 function renderInflectionTable(sentence) {
-  const [start, end, tableKey, markedCell, endingLength, infinitive, attachedPrefix] = inflectionMarks(sentence).find(([markStart]) => markStart === state.inflectionMark.start);
+  const [start, end, tableKey, markedCell, endingLength, infinitive, attachedPrefix, government] = inflectionMarks(sentence).find(([markStart]) => markStart === state.inflectionMark.start);
   const tableType = state.inflection.typer[tableKey.split("|")[0]];
   const cells = state.inflection.tabeller[tableKey].map((cell) => (tableKey.includes("|") ? attachedPrefix + cell : cell));
   const wordCharacters = [...sentence.de].slice(start, end);
@@ -670,6 +670,8 @@ function renderInflectionTable(sentence) {
     <div class="inflection-word">${escapeHTML(wordCharacters.slice(0, wordCharacters.length - endingLength).join(""))}<span class="marked">${escapeHTML(wordCharacters.slice(wordCharacters.length - endingLength).join(""))}</span></div>
     <div class="inflection-title">${escapeHTML(tableType.titel)}${infinitive ? `<br>Infinitiv: ${escapeHTML(infinitive)}` : ""}</div>
     <table>${header}${rows}</table>
+    ${state.inflection.rektion[government].map(([title, verbs]) => `<div class="government-title">${escapeHTML(title)}</div><div class="government-verbs">${verbs
+      .map(([verb, gloss]) => `<span${verb === infinitive ? ' class="marked"' : ""}>${escapeHTML(verb)} <small>${escapeHTML(gloss)}</small></span>`).join("")}</div>`).join("")}
   </div></div>`;
 }
 
